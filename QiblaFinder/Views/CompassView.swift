@@ -37,7 +37,7 @@ struct CompassView: View {
                 HStack {
                     ShareLink(
                         item: shareText,
-                        subject: Text("QiblaFinder — Free Qibla Compass")
+                        subject: Text("Qibla Finder Ad Free")
                     ) {
                         Image(systemName: "square.and.arrow.up")
                             .font(.system(size: 17, weight: .medium))

@@ -98,7 +98,7 @@ struct QiblaMapView: View {
                 HStack(alignment: .top) {
                     ShareLink(
                         item: settings.promotionalShareText,
-                        subject: Text("QiblaFinder — Free Qibla Compass")
+                        subject: Text("Qibla Finder Ad Free")
                     ) {
                         Image(systemName: "square.and.arrow.up")
                             .font(.system(size: 18, weight: .medium))
