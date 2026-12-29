@@ -34,7 +34,7 @@ struct SettingsView: View {
                     }
                 }
 
-                Section("About QiblaFinder") {
+                Section("About Qibla Finder") {
                     LabeledContent("Price", value: "100% Free")
                     LabeledContent("Ads", value: "None")
                     LabeledContent("Location Services", value: "Apple CoreLocation & MapKit")
