@@ -15,9 +15,7 @@ struct CompassView: View {
     }
 
     private var shareText: String {
-        let bearing = Int(locationManager.qiblaBearing.rounded())
-        let distance = Int(locationManager.distanceToKaabaKm.rounded())
-        return "Qibla direction from \(locationManager.locationName): \(bearing)° (\(distance) km to Kaaba)"
+        settings.promotionalShareText
     }
 
     var body: some View {
@@ -37,7 +35,10 @@ struct CompassView: View {
             VStack(spacing: 14) {
                 // Top navigation bar
                 HStack {
-                    ShareLink(item: shareText) {
+                    ShareLink(
+                        item: shareText,
+                        subject: Text("QiblaFinder — Free Qibla Compass")
+                    ) {
                         Image(systemName: "square.and.arrow.up")
                             .font(.system(size: 17, weight: .medium))
                             .foregroundStyle(.white.opacity(0.9))

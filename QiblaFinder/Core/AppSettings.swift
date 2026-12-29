@@ -20,4 +20,14 @@ final class AppSettings: ObservableObject {
     var compassTitle: String {
         "Qibla Compass"
     }
+
+    /// Replace with your exact App Store URL (e.g. https://apps.apple.com/app/id1234567890) once live.
+    static let appStoreURL = URL(string: "https://apps.apple.com/search?term=QiblaFinder")!
+
+    var promotionalShareText: String {
+        """
+        Find the exact Qibla direction anywhere in the world — 100% free and ad-free!
+        Download QiblaFinder for iPhone: \(Self.appStoreURL.absoluteString)
+        """
+    }
 }

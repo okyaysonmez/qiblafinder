@@ -93,9 +93,25 @@ struct QiblaMapView: View {
                 }
             }
 
-            // Top-right floating map controls (Layer toggle + Recenter)
+            // Top bar: Share button (left) + Map controls (right)
             VStack {
-                HStack {
+                HStack(alignment: .top) {
+                    ShareLink(
+                        item: settings.promotionalShareText,
+                        subject: Text("QiblaFinder — Free Qibla Compass")
+                    ) {
+                        Image(systemName: "square.and.arrow.up")
+                            .font(.system(size: 18, weight: .medium))
+                            .foregroundStyle(.white)
+                            .frame(width: 44, height: 44)
+                            .background(
+                                Circle()
+                                    .fill(Color.black.opacity(0.72))
+                            )
+                    }
+                    .padding(.leading, 14)
+                    .padding(.top, 56)
+
                     Spacer()
                     VStack(spacing: 2) {
                         Button {
