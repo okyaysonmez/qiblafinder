@@ -8,6 +8,9 @@ workflows:
       # Name your integration "app_store_connect" (or update this name to match)
       app_store_connect: app_store_connect
     environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.ummah.QiblaFinder
       vars:
         XCODE_PROJECT: "QiblaFinder.xcodeproj"
         XCODE_SCHEME: "QiblaFinder"
