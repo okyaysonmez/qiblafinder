@@ -21,8 +21,8 @@ final class AppSettings: ObservableObject {
         "Qibla Compass"
     }
 
-    /// Replace with your exact App Store URL (e.g. https://apps.apple.com/app/id1234567890) once live.
-    static let appStoreURL = URL(string: "https://apps.apple.com/search?term=QiblaFinder")!
+    /// Direct App Store link for Qibla Finder — Ad Free
+    static let appStoreURL = URL(string: "https://apps.apple.com/app/id6853841516")!
 
     var promotionalShareText: String {
         """
