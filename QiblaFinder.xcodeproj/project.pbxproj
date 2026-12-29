@@ -1,0 +1,401 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* QiblaFinderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000010000000000000001 /* QiblaFinderApp.swift */; };
+		A10000020000000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000020000000000000001 /* ContentView.swift */; };
+		A10000030000000000000001 /* QiblaCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000030000000000000001 /* QiblaCalculator.swift */; };
+		A10000040000000000000001 /* LocationHeadingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000040000000000000001 /* LocationHeadingManager.swift */; };
+		A10000050000000000000001 /* QiblaFeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000050000000000000001 /* QiblaFeedbackManager.swift */; };
+		A10000060000000000000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000060000000000000001 /* AppSettings.swift */; };
+		A10000070000000000000001 /* KaabaBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000070000000000000001 /* KaabaBadgeView.swift */; };
+		A10000080000000000000001 /* CompassView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000080000000000000001 /* CompassView.swift */; };
+		A10000090000000000000001 /* QiblaMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000090000000000000001 /* QiblaMapView.swift */; };
+		A10000100000000000000001 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000100000000000000001 /* SettingsView.swift */; };
+		A10000110000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000110000000000000001 /* Assets.xcassets */; };
+		A10000120000000000000001 /* QiblaCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000120000000000000001 /* QiblaCalculatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D10000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C10000010000000000000001;
+			remoteInfo = QiblaFinder;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A20000010000000000000001 /* QiblaFinderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaFinderApp.swift; sourceTree = "<group>"; };
+		A20000020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A20000030000000000000001 /* QiblaCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaCalculator.swift; sourceTree = "<group>"; };
+		A20000040000000000000001 /* LocationHeadingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationHeadingManager.swift; sourceTree = "<group>"; };
+		A20000050000000000000001 /* QiblaFeedbackManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaFeedbackManager.swift; sourceTree = "<group>"; };
+		A20000060000000000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		A20000070000000000000001 /* KaabaBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KaabaBadgeView.swift; sourceTree = "<group>"; };
+		A20000080000000000000001 /* CompassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompassView.swift; sourceTree = "<group>"; };
+		A20000090000000000000001 /* QiblaMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaMapView.swift; sourceTree = "<group>"; };
+		A20000100000000000000001 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000110000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000120000000000000001 /* QiblaCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QiblaCalculatorTests.swift; sourceTree = "<group>"; };
+		A20000130000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C20000010000000000000001 /* QiblaFinder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QiblaFinder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C20000020000000000000001 /* QiblaFinderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QiblaFinderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F10000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D20000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				D20000020000000000000001 /* QiblaFinder */,
+				D20000030000000000000001 /* QiblaFinderTests */,
+				D20000040000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D20000020000000000000001 /* QiblaFinder */ = {
+			isa = PBXGroup;
+			children = (
+				A20000010000000000000001 /* QiblaFinderApp.swift */,
+				A20000020000000000000001 /* ContentView.swift */,
+				D20000050000000000000001 /* Core */,
+				D20000060000000000000001 /* Views */,
+				A20000110000000000000001 /* Assets.xcassets */,
+				A20000130000000000000001 /* Info.plist */,
+			);
+			path = QiblaFinder;
+			sourceTree = "<group>";
+		};
+		D20000030000000000000001 /* QiblaFinderTests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000120000000000000001 /* QiblaCalculatorTests.swift */,
+			);
+			path = QiblaFinderTests;
+			sourceTree = "<group>";
+		};
+		D20000040000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C20000010000000000000001 /* QiblaFinder.app */,
+				C20000020000000000000001 /* QiblaFinderTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D20000050000000000000001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A20000030000000000000001 /* QiblaCalculator.swift */,
+				A20000040000000000000001 /* LocationHeadingManager.swift */,
+				A20000050000000000000001 /* QiblaFeedbackManager.swift */,
+				A20000060000000000000001 /* AppSettings.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		D20000060000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A20000070000000000000001 /* KaabaBadgeView.swift */,
+				A20000080000000000000001 /* CompassView.swift */,
+				A20000090000000000000001 /* QiblaMapView.swift */,
+				A20000100000000000000001 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C10000010000000000000001 /* QiblaFinder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000020000000000000001 /* Build configuration list for PBXNativeTarget "QiblaFinder" */;
+			buildPhases = (
+				F20000010000000000000001 /* Sources */,
+				F10000010000000000000001 /* Frameworks */,
+				F30000010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QiblaFinder;
+			productName = QiblaFinder;
+			productReference = C20000010000000000000001 /* QiblaFinder.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C10000020000000000000001 /* QiblaFinderTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000030000000000000001 /* Build configuration list for PBXNativeTarget "QiblaFinderTests" */;
+			buildPhases = (
+				F20000020000000000000001 /* Sources */,
+				F10000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B10000020000000000000001 /* PBXTargetDependency */,
+			);
+			name = QiblaFinderTests;
+			productName = QiblaFinderTests;
+			productReference = C20000020000000000000001 /* QiblaFinderTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D10000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					C10000010000000000000001 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					C10000020000000000000001 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = C10000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = E10000010000000000000001 /* Build configuration list for PBXProject "QiblaFinder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D20000010000000000000001;
+			productRefGroup = D20000040000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C10000010000000000000001 /* QiblaFinder */,
+				C10000020000000000000001 /* QiblaFinderTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F30000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000110000000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F20000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* QiblaFinderApp.swift in Sources */,
+				A10000020000000000000001 /* ContentView.swift in Sources */,
+				A10000030000000000000001 /* QiblaCalculator.swift in Sources */,
+				A10000040000000000000001 /* LocationHeadingManager.swift in Sources */,
+				A10000050000000000000001 /* QiblaFeedbackManager.swift in Sources */,
+				A10000060000000000000001 /* AppSettings.swift in Sources */,
+				A10000070000000000000001 /* KaabaBadgeView.swift in Sources */,
+				A10000080000000000000001 /* CompassView.swift in Sources */,
+				A10000090000000000000001 /* QiblaMapView.swift in Sources */,
+				A10000100000000000000001 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20000020000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000120000000000000001 /* QiblaCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B10000020000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C10000010000000000000001 /* QiblaFinder */;
+			targetProxy = B10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E20000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E20000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QiblaFinder/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ummah.QiblaFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E20000040000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QiblaFinder/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ummah.QiblaFinder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E20000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ummah.QiblaFinderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QiblaFinder.app/QiblaFinder";
+			};
+			name = Debug;
+		};
+		E20000060000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ummah.QiblaFinderTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QiblaFinder.app/QiblaFinder";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000010000000000000001 /* Build configuration list for PBXProject "QiblaFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20000010000000000000001 /* Debug */,
+				E20000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000020000000000000001 /* Build configuration list for PBXNativeTarget "QiblaFinder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20000030000000000000001 /* Debug */,
+				E20000040000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000030000000000000001 /* Build configuration list for PBXNativeTarget "QiblaFinderTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20000050000000000000001 /* Debug */,
+				E20000060000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D10000010000000000000001 /* Project object */;
+}
