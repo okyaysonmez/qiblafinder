@@ -27,7 +27,7 @@ final class AppSettings: ObservableObject {
     var promotionalShareText: String {
         """
         Find the exact Qibla direction anywhere in the world — 100% free and ad-free!
-        Download QiblaFinder for iPhone: \(Self.appStoreURL.absoluteString)
+        Download Qibla Finder - Ad Free for iPhone: \(Self.appStoreURL.absoluteString)
         """
     }
 }
