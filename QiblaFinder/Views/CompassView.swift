@@ -22,12 +22,12 @@ struct CompassView: View {
 
     var body: some View {
         ZStack {
-            // Warm bronze/wood-inspired gradient from Screenshots 1 & 2
+            // Rich deep emerald green gradient background
             LinearGradient(
                 colors: [
-                    Color(red: 0.22, green: 0.17, blue: 0.04),
-                    Color(red: 0.14, green: 0.11, blue: 0.02),
-                    Color(red: 0.09, green: 0.07, blue: 0.01)
+                    Color(red: 0.04, green: 0.22, blue: 0.16),
+                    Color(red: 0.03, green: 0.15, blue: 0.11),
+                    Color(red: 0.015, green: 0.09, blue: 0.06)
                 ],
                 startPoint: .top,
                 endPoint: .bottom
