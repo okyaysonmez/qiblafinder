@@ -14,22 +14,6 @@ final class LocationHeadingManager: NSObject, ObservableObject {
     @Published private(set) var isHeadingAvailable: Bool = CLLocationManager.headingAvailable()
     @Published private(set) var needsCalibration: Bool = false
 
-    /// Optional manual heading override for Simulator or demo testing.
-    @Published var isDemoMode: Bool = false {
-        didSet {
-            if isDemoMode {
-                currentHeading = demoHeading
-            }
-        }
-    }
-    @Published var demoHeading: Double = 0.0 {
-        didSet {
-            if isDemoMode {
-                currentHeading = QiblaCalculator.normalizedDegrees(demoHeading)
-            }
-        }
-    }
-
     private let locationManager = CLLocationManager()
     private let geocoder = CLGeocoder()
     private var lastGeocodedLocation: CLLocation?
@@ -141,7 +125,6 @@ extension LocationHeadingManager: CLLocationManagerDelegate {
         let accuracy = newHeading.headingAccuracy
 
         Task { @MainActor in
-            guard !self.isDemoMode else { return }
             self.headingAccuracy = accuracy
             self.needsCalibration = accuracy < 0 || accuracy > 25
 

@@ -102,23 +102,8 @@ struct CompassView: View {
                         .monospacedDigit()
                 }
 
-                // Calibration warning or Simulator demo slider
-                if locationManager.isDemoMode || !locationManager.isHeadingAvailable {
-                    VStack(spacing: 4) {
-                        Text("Demo Heading: \(Int(locationManager.currentHeading.rounded()))°")
-                            .font(.caption)
-                            .foregroundStyle(.white.opacity(0.75))
-                        Slider(value: $locationManager.demoHeading, in: 0...359, step: 1)
-                            .tint(Color(red: 0.85, green: 0.72, blue: 0.35))
-                            .padding(.horizontal, 36)
-                            .onAppear {
-                                if !locationManager.isHeadingAvailable && !locationManager.isDemoMode {
-                                    locationManager.isDemoMode = true
-                                }
-                            }
-                    }
-                    .padding(.bottom, 4)
-                } else if locationManager.needsCalibration {
+                // Calibration warning when magnetometer needs figure-8 calibration
+                if locationManager.needsCalibration {
                     Button {
                         locationManager.dismissCalibrationWarning()
                     } label: {

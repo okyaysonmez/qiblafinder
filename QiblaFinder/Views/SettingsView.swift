@@ -34,22 +34,6 @@ struct SettingsView: View {
                     }
                 }
 
-                Section("Testing / Simulator") {
-                    Toggle("Manual Heading Mode", isOn: $locationManager.isDemoMode)
-                    if locationManager.isDemoMode {
-                        VStack(alignment: .leading, spacing: 6) {
-                            HStack {
-                                Text("Simulated Heading")
-                                Spacer()
-                                Text("\(Int(locationManager.demoHeading.rounded()))°")
-                                    .foregroundStyle(.secondary)
-                                    .monospacedDigit()
-                            }
-                            Slider(value: $locationManager.demoHeading, in: 0...359, step: 1)
-                        }
-                    }
-                }
-
                 Section("About QiblaFinder") {
                     LabeledContent("Price", value: "100% Free")
                     LabeledContent("Ads", value: "None")
